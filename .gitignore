@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Environments
+.env
+venv/
+env/
+/venv
+/env
+*.egg
+.Python
+.venv/
+
+# Editor/OS files
+.DS_Store
+.vscode/
+Thumbs.db
+
+# Jupyter Notebook files
+.ipynb_checkpoints
+
+# Caches
+.mypy_cache/
+.pytest_cache/
+pip-log.txt
+pip-delete-this-file.txt
+.coverage
+.coverage.*
+.ruff_cache/
+
+# Databases
+*.sqlite3
+*.db

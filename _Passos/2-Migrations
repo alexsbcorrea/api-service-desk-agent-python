@@ -1,0 +1,10 @@
+Defina a variável de ambiente do Flask CLI
+# set FLASK_APP=app.py
+
+Inicialize o setup de Migração
+# flask db init
+
+Rodas as migrações
+# flask db migrate -m "nome da migração"
+
+# flask db upgrade
